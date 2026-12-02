@@ -1,0 +1,75 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "bluetooth_confirm": {
+        "description": "Do you want to set up {name}?"
+      },
+      "user": {
+        "title": "Choose a string light",
+        "data": {
+          "address": "Device"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "This string light is already set up.",
+      "already_in_progress": "This string light is already set up.",
+      "no_devices_found": "No Aigostar string light found. Make sure it is powered and within range of a Bluetooth proxy.",
+      "not_supported": "This Aigostar light is a different type and is not supported."
+    }
+  },
+  "entity": {
+    "light": {
+      "string_light": {
+        "state_attributes": {
+          "effect": {
+            "state": {
+              "off": "Off",
+              "sync_breathe": "Sync breathe",
+              "async_breathe": "Async breathe",
+              "sync_jump": "Sync jump",
+              "async_jump": "Async jump",
+              "sync_fade": "Sync fade",
+              "async_fade": "Async fade",
+              "sync_strobe": "Sync strobe",
+              "async_strobe": "Async strobe",
+              "flicker": "Flicker",
+              "flowers_back_and_forth": "Flowers back and forth",
+              "chase": "Chase",
+              "meteor": "Meteor",
+              "flowing_water": "Flowing water",
+              "cover": "Cover",
+              "blocks": "Blocks",
+              "fill_fade": "Fill and fade",
+              "fill_jump": "Fill and jump",
+              "fill_breathe": "Fill and breathe",
+              "colorful_static": "Colourful static",
+              "colorful_flash": "Colourful flash",
+              "colorful_breathe": "Colourful breathe",
+              "collision": "Collision",
+              "interval": "Interval",
+              "gorgeous": "Gorgeous",
+              "segments_async_breathe": "Segments async breathe",
+              "segments_async_jump": "Segments async jump",
+              "segments_async_strobe": "Segments async strobe",
+              "blocks_accelerate": "Accelerating blocks",
+              "colorful_race": "Colourful race",
+              "blink_transition": "Blink with transition",
+              "squirm": "Squirm",
+              "colors_async_strobe": "Colours async strobe"
+            }
+          }
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "device_not_found": {
+      "message": "String light {address} is not in range of a Bluetooth adapter or proxy right now."
+    },
+    "cannot_connect": {
+      "message": "Could not reach the string light: {error}"
+    }
+  }
+}

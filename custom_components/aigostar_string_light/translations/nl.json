@@ -1,0 +1,75 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "bluetooth_confirm": {
+        "description": "Wil je {name} instellen?"
+      },
+      "user": {
+        "title": "Kies een lichtsnoer",
+        "data": {
+          "address": "Apparaat"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Dit lichtsnoer is al ingesteld.",
+      "already_in_progress": "Dit lichtsnoer is al ingesteld.",
+      "no_devices_found": "Geen Aigostar-lichtsnoer gevonden. Controleer of het stroom heeft en binnen bereik van een Bluetooth-proxy is.",
+      "not_supported": "Dit Aigostar-licht is een ander type en wordt niet ondersteund."
+    }
+  },
+  "entity": {
+    "light": {
+      "string_light": {
+        "state_attributes": {
+          "effect": {
+            "state": {
+              "off": "Uit",
+              "sync_breathe": "Samen ademen",
+              "async_breathe": "Om de beurt ademen",
+              "sync_jump": "Samen springen",
+              "async_jump": "Om de beurt springen",
+              "sync_fade": "Samen overvloeien",
+              "async_fade": "Om de beurt overvloeien",
+              "sync_strobe": "Samen stroboscoop",
+              "async_strobe": "Om de beurt stroboscoop",
+              "flicker": "Flikkeren",
+              "flowers_back_and_forth": "Bloemen heen en weer",
+              "chase": "Achtervolgen",
+              "meteor": "Meteoor",
+              "flowing_water": "Stromend water",
+              "cover": "Bedekken",
+              "blocks": "Blokken",
+              "fill_fade": "Vullen en overvloeien",
+              "fill_jump": "Vullen en springen",
+              "fill_breathe": "Vullen en ademen",
+              "colorful_static": "Kleurrijk vast",
+              "colorful_flash": "Kleurrijk flitsen",
+              "colorful_breathe": "Kleurrijk ademen",
+              "collision": "Botsen",
+              "interval": "Interval",
+              "gorgeous": "Prachtig",
+              "segments_async_breathe": "Segmenten om de beurt ademen",
+              "segments_async_jump": "Segmenten om de beurt springen",
+              "segments_async_strobe": "Segmenten om de beurt stroboscoop",
+              "blocks_accelerate": "Versnellende blokken",
+              "colorful_race": "Kleurrijke race",
+              "blink_transition": "Knipperen met overgang",
+              "squirm": "Kronkelen",
+              "colors_async_strobe": "Kleuren om de beurt stroboscoop"
+            }
+          }
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "device_not_found": {
+      "message": "Lichtsnoer {address} is nu niet binnen bereik van een Bluetooth-adapter of -proxy."
+    },
+    "cannot_connect": {
+      "message": "Lichtsnoer niet bereikbaar: {error}"
+    }
+  }
+}

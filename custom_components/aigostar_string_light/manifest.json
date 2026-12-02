@@ -1,0 +1,21 @@
+{
+  "domain": "aigostar_string_light",
+  "name": "Aigostar Bluetooth String Light",
+  "bluetooth": [
+    {
+      "manufacturer_id": 21326,
+      "service_data_uuid": "0000faaf-0000-1000-8000-00805f9b34fb",
+      "connectable": true
+    }
+  ],
+  "codeowners": ["@rgerr"],
+  "config_flow": true,
+  "dependencies": ["bluetooth_adapters"],
+  "documentation": "https://github.com/rgerr/ha-aigostar-string-light",
+  "integration_type": "device",
+  "iot_class": "assumed_state",
+  "issue_tracker": "https://github.com/rgerr/ha-aigostar-string-light/issues",
+  "loggers": ["custom_components.aigostar_string_light"],
+  "requirements": [],
+  "version": "0.1.2"
+}

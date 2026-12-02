@@ -1,0 +1,11 @@
+pytest-homeassistant-custom-component
+# Needed to import Home Assistant's bluetooth component.
+aiousbwatcher
+bleak
+bleak-retry-connector
+bluetooth-adapters
+bluetooth-auto-recovery
+bluetooth-data-tools
+dbus-fast
+habluetooth
+serialx
